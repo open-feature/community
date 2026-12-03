@@ -431,7 +431,7 @@ repos:
   slidev-open-feature:
     description: Community Slidev template for OpenFeature presentations
   skills:
-    description: Agent Skills for building with OpenFeature SDKs, providers, and flagd
+    description: Vendor-neutral Agent Skills for building with OpenFeature SDKs
   spec:
     description: OpenFeature specification
   swift-sdk:
