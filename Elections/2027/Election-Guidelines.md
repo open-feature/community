@@ -65,9 +65,9 @@ The three candidates with the most votes win the election.
 The winners should be from different organizations (at most 1/3 from the same organization, including continuing Governance Committee members).
 If the outcomes of an election result in greater than 1/3 representation (or maximum of two, whichever is greater), the lowest vote getters from any particular company will be removed until representation on the committee is equal or less than one-third.
 
-If there is a draw between the lower ranked candidates, there will be a runoff election between the tied candidates.
+If there is a draw between the lower ranked candidates for the remaining seat or seats, there will be a runoff election between the tied candidates.
 The runoff election will be held within 48 hours of the original election.
-The runoff election will be a simple majority vote, and the candidate with the most votes will be elected.
+The runoff election will also use approval voting: each voter may select up to as many candidates as there are seats still to fill, and that number of candidates with the most votes will be elected.
 
 Per Helios, voting is entirely private: nobody will know any individual's vote.
 
