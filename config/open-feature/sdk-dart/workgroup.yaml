@@ -6,7 +6,8 @@ emeritus: []
 triagers:
   - cupofcat
 
-approvers: []
+approvers:
+  - leoromanovsky
 
 maintainers:
   - ABC2015
