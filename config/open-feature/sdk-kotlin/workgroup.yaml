@@ -10,12 +10,12 @@ triagers:
 
 approvers: 
   - bencehornak
-  - typotter
   
 maintainers:
   - fabriziodemaria
   - nicklasl
   - toddbaert
+  - typotter
   - vahidlazio
 
 admins: []
