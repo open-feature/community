@@ -21,6 +21,11 @@ Members whose terms are expiring who wish to stand for re-election should open a
 
 In alphabetical order:
 
+### Weyert de Boer
+- Company: Independent
+- GitHub: [weyert](https://github.com/weyert)
+- Description: I’m a software engineer based in Seoul and a former member of the OpenFeature Governance Committee. During my term, I helped establish the Vendor Council and facilitated meetings so vendors could work through interoperability issues together. At FNZ, I helped put OpenFeature into practice and advocated for its adoption. I also contributed the [.NET OFREP provider](https://github.com/open-feature/dotnet-sdk-contrib/pull/428) and the [React FeatureFlag component](https://github.com/open-feature/js-sdk/pull/1164). I’m running to return to the committee because I want more teams to be able to adopt OpenFeature and switch providers with confidence. I wouldd bring feedback from adopters and vendors into the same conversation, support practical migration guides and examples, and introduce more developers in South Korea (Asia) to the project through local talks and workshops.
+
 <!--
 ### Candidate Name
 - Company: Company Name
