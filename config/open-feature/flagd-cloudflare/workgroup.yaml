@@ -1,0 +1,9 @@
+repos:
+  - flagd-ofrep-cf-worker
+
+maintainers:
+  - jonathannorris
+  - JamieSinn
+  - toddbaert
+
+admins: []
